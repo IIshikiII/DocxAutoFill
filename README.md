@@ -256,7 +256,7 @@ CI runs both suites on every push (`.github/workflows/ci.yml`).
 ## Tech stack
 
 - **Backend:** Python 3.12, FastAPI, SQLAlchemy 2.0 (PostgreSQL in Docker /
-  SQLite locally), argon2-cffi, docxtpl, docxcompose, pandas, pydantic-settings
+  SQLite locally), argon2-cffi, docform, docxcompose, pandas, pydantic-settings
 - **Frontend:** React 18, TypeScript, Vite, @xyflow/react, custom RU/EN i18n
 - **Tooling:** uv, ruff, mypy, pytest · ESLint, Prettier, Vitest
 - **Deploy:** Docker Compose, nginx, Let's Encrypt (lego, short-lived IP certs)
