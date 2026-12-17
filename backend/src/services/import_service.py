@@ -8,7 +8,7 @@ import io
 import logging
 
 import pandas as pd
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from fastapi import UploadFile
 
 from services.validation import validate_excel, validate_words

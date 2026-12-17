@@ -20,7 +20,7 @@ from typing import Optional, Union
 import pandas as pd
 from docx import Document
 from docxcompose.composer import Composer
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 from domain.archive_model import ArchiveOptions, merged_file_name
 from domain.graph import NodeGraph
